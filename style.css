@@ -1,0 +1,54 @@
+body {
+    text-align: center;
+    background-image: url('./images/jungle.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 30px;
+}
+
+.animal-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.animal {
+    width: 150px;
+    height: 150px;
+    border: 8px solid #3e2723;
+    border-radius: 15px;
+    font-size: 3rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.1s;
+}
+
+.pressed {
+    box-shadow: 0 0 20px white;
+    opacity: 0.6;
+    transform: scale(0.95);
+}
+
+.l { background-image: url('./images/lion.jpg'); }
+.e { background-image: url('./images/elephant.jpg'); }
+.m { background-image: url('./images/monkey.jpg'); }
+.p { background-image: url('./images/parrot.jpg'); }
+.s { background-image: url('./images/snake.jpg'); }
+.z { background-image: url('./images/zebra.jpg'); }
+.t { background-image: url('./images/tiger.jpg'); }
